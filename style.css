@@ -1,0 +1,176 @@
+
+/* GENERAL STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #0dedc1;
+    color: #24c60f;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+header {
+    background: #07c941;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header h1 {
+    color: #0dea8a;
+    font-size: 26px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #11e74d;
+}
+
+/* HERO SECTION */
+#home {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+#home h1 {
+    font-size: 48px;
+    color: #0fa838;
+    margin-bottom: 15px;
+}
+
+#home p {
+    font-size: 20px;
+    color: #cbd5e1;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 30px;
+    background: #08f1bb;
+    color: #0f172a;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+/* ALL SECTIONS */
+section {
+    padding: 80px 10%;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #0eea62;
+    margin-bottom: 30px;
+}
+
+/* ABOUT */
+#about p {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    color: #cbd5e1;
+    font-size: 18px;
+}
+
+/* SKILLS */
+#skills {
+    text-align: center;
+}
+
+#skills p {
+    display: inline-block;
+    background: #09e66c;
+    padding: 12px 25px;
+    margin: 10px;
+    border-radius: 8px;
+    border: 1px solid #08df3e;
+}
+
+/* PROJECTS */
+#projects {
+    text-align: center;
+}
+
+.project {
+    background: #0be65f;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 5px 20px #0ce3b133;
+}
+
+/* CONTACT */
+#contact {
+    text-align: center;
+}
+
+#contact a {
+    color: #07e053;
+    text-decoration: none;
+}
+
+/* FOOTER */
+footer {
+    background: #0ae8a2;
+    text-align: center;
+    padding: 25px;
+    color: #cbd5e1;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    #home h1 {
+        font-size: 32px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+}
